@@ -2,6 +2,7 @@
 
 > **СБОРКА + ПРОШИВКА (2026-06-16): [docs/BUILD-AND-FLASH.md](docs/BUILD-AND-FLASH.md)** — единый источник истины.
 > **PRODUCT BASELINE (2026-06-17): [docs/PRODUCT-BASELINE-2026-06-17-QN19.md](docs/PRODUCT-BASELINE-2026-06-17-QN19.md)** — текущая P1/P2-архитектура и факты live QN19.
+> **MUSE BLE-ONLY FEASIBILITY (2026-11-27): [docs/CARTHING-MUSE-BLE-FEASIBILITY-2026-11-27.md](docs/CARTHING-MUSE-BLE-FEASIBILITY-2026-11-27.md)** — как превратить Car Thing в Muse-гаджет без Wi-Fi, роль телефона, риски и поэтапный план.
 > **START FROM ZERO: [docs/GETTING-STARTED-FROM-ZERO.md](docs/GETTING-STARTED-FROM-ZERO.md)** — установка зависимостей, `superbird-tool`, прошивка, USB/NCM, SSH, bake.
 > **CLEANUP LEDGER (2026-06-17): [docs/REPOSITORY-CLEANUP-2026-06-17.md](docs/REPOSITORY-CLEANUP-2026-06-17.md)** — что активно, что архив, что нельзя удалять без манифеста.
 > **АКТУАЛЬНОЕ СОСТОЯНИЕ (вход для агентов): [docs/SYSTEM-STATE-2026-06-10.md](docs/SYSTEM-STATE-2026-06-10.md)**
